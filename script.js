@@ -12,7 +12,7 @@ menuBtn.addEventListener("click", () => {
   menuBtn.textContent = isOpen ? "✕" : "☰";
 });
 
-// Close menu after clicking a link
+// Close menu after clicking a navigation link
 document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
@@ -22,7 +22,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 });
 
 // Automatic Copyright Year
-const footer = document.querySelector("footer p");
+const copyright = document.getElementById("copyright");
 
-footer.textContent =
+copyright.textContent =
   `© ${new Date().getFullYear()} Daniel. All Rights Reserved.`;

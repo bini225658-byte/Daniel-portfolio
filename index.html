@@ -4,10 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Daniel's personal portfolio website">
+  <meta name="description" content="Daniel's personal portfolio - Web Developer at the University of Gondar, Ethiopia.">
   <title>Daniel | Web Developer</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Navigation -->
@@ -16,7 +17,10 @@
       <a href="#home" class="logo">DAN<span>IEL</span></a>
 
       <button class="menu-btn" id="menuBtn"
-        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+      </button>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
@@ -30,52 +34,127 @@
 
   <main>
 
-    <!-- Hero Section -->
+    <!-- HOME SECTION -->
     <section class="hero" id="home">
+
       <div class="hero-content">
         <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
         <h1>Hello, I'm <span>Daniel</span></h1>
+
         <h2>I'm a <span>Web Developer</span></h2>
 
         <p class="hero-description">
           I create modern, responsive and user-friendly websites.
-          I enjoy learning new technologies and building creative
-          digital experiences.
+          I enjoy learning new technologies, solving problems
+          and building creative digital experiences.
         </p>
 
         <div class="hero-buttons">
-          <a href="#projects" class="btn primary-btn">View My Work</a>
-          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+          <a href="#projects" class="btn primary-btn">
+            View My Work
+          </a>
+
+          <a href="#contact" class="btn secondary-btn">
+            Contact Me
+          </a>
         </div>
       </div>
 
-      <!-- Profile Without Photo -->
       <div class="hero-image">
         <div class="profile-circle">
           <span>D</span>
         </div>
       </div>
+
     </section>
 
-    <!-- About Section -->
-    <section class="section" id="about">
-      <p class="section-label">GET TO KNOW ME</p>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+
+      <p class="section-label">DISCOVER MY JOURNEY</p>
       <h2 class="section-title">About Me</h2>
 
-      <div class="about-content">
-        <p>
-          Hello! My name is Daniel. I am a Web Developer
-          passionate about creating modern and responsive
-          websites. I enjoy learning web development and
-          improving my programming skills.
-        </p>
+      <div class="about-layout">
+
+        <div class="about-main">
+          <h3>Hello! I'm Daniel</h3>
+
+          <p>
+            I am a Web Developer interested in designing and
+            building modern, responsive and user-friendly
+            digital experiences.
+          </p>
+
+          <p>
+            I enjoy turning ideas into practical web applications.
+            My interests include frontend development, website
+            design, application development and database systems.
+          </p>
+
+          <p>
+            I am continuously learning new technologies,
+            improving my programming skills and working on
+            projects that help me grow as a developer.
+          </p>
+        </div>
+
+        <div class="about-details">
+
+          <div class="about-card">
+            <div class="about-icon">🎓</div>
+            <div>
+              <h3>Education</h3>
+              <p>
+                Studying at the University of Gondar,
+                Gondar, Ethiopia.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <div class="about-icon">💻</div>
+            <div>
+              <h3>Development Focus</h3>
+              <p>
+                Building responsive websites, interactive
+                interfaces and useful digital applications.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <div class="about-icon">🎯</div>
+            <div>
+              <h3>Career Goals</h3>
+              <p>
+                To grow as a Full-Stack Web Developer
+                and build practical software solutions.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <div class="about-icon">🚀</div>
+            <div>
+              <h3>Personal Interests</h3>
+              <p>
+                Technology, creative web design,
+                programming and problem-solving.
+              </p>
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
+
+    <!-- SKILLS SECTION -->
     <section class="section skills-section" id="skills">
-      <p class="section-label">WHAT I KNOW</p>
+
+      <p class="section-label">WHAT I WORK WITH</p>
       <h2 class="section-title">My Skills</h2>
 
       <div class="skills-grid">
@@ -83,81 +162,214 @@
         <div class="skill-card">
           <div class="skill-icon">HTML</div>
           <h3>HTML5</h3>
-          <p>Website structure and content.</p>
+          <p>Creating structured website content.</p>
         </div>
 
         <div class="skill-card">
           <div class="skill-icon">CSS</div>
           <h3>CSS3</h3>
-          <p>Modern website styling and design.</p>
+          <p>Designing modern and responsive layouts.</p>
         </div>
 
         <div class="skill-card">
           <div class="skill-icon">JS</div>
           <h3>JavaScript</h3>
-          <p>Interactive website functionality.</p>
+          <p>Adding interactive website functionality.</p>
         </div>
 
         <div class="skill-card">
           <div class="skill-icon">WEB</div>
           <h3>Responsive Design</h3>
-          <p>Layouts for mobile and desktop.</p>
+          <p>Building layouts for desktop and mobile.</p>
         </div>
 
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-      <p class="section-label">MY WORK</p>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+
+      <p class="section-label">MY DEVELOPMENT WORK</p>
       <h2 class="section-title">My Projects</h2>
+
+      <p class="section-description">
+        Here are some of my software and web development projects.
+      </p>
 
       <div class="projects-grid">
 
+        <!-- PROJECT 1 -->
         <div class="project-card">
           <div class="project-icon">01</div>
-          <h3>Personal Website</h3>
-          <p>My personal portfolio website.</p>
+
+          <h3>Smart Study App</h3>
+
+          <p>
+            A student learning application designed to support
+            organized learning. The project focuses on helping
+            students manage study activities and access useful
+            learning features in one place.
+          </p>
+
+          <div class="project-tags">
+            <span>Android</span>
+            <span>Java</span>
+            <span>SQLite</span>
+          </div>
         </div>
 
+
+        <!-- PROJECT 2 -->
         <div class="project-card">
           <div class="project-icon">02</div>
-          <h3>Study Application</h3>
-          <p>A student learning application project.</p>
+
+          <h3>Calendar Application</h3>
+
+          <p>
+            A calendar application concept for organizing
+            daily schedules, planning activities, managing
+            events and keeping track of important dates.
+          </p>
+
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
         </div>
 
+
+        <!-- PROJECT 3 -->
         <div class="project-card">
           <div class="project-icon">03</div>
-          <h3>Web Project</h3>
-          <p>A space to showcase another web project.</p>
+
+          <h3>Furniture Website</h3>
+
+          <p>
+            A modern furniture website concept for displaying
+            furniture products, browsing categories and
+            presenting product information through a
+            responsive user interface.
+          </p>
+
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+
+
+        <!-- PROJECT 4 -->
+        <div class="project-card">
+          <div class="project-icon">04</div>
+
+          <h3>Student Management System</h3>
+
+          <p>
+            A web application concept for organizing student
+            profiles, academic records, course information
+            and educational data in a structured system.
+          </p>
+
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
         </div>
 
       </div>
     </section>
 
-    <!-- Contact Section -->
+
+    <!-- CONTACT SECTION -->
     <section class="section contact-section" id="contact">
+
       <p class="section-label">LET'S CONNECT</p>
       <h2 class="section-title">Contact Me</h2>
 
-      <p>
-        Have a question or project idea? Feel free to email me.
-      </p>
+      <div class="contact-layout">
 
-      <a href="mailto:habteyy17@gmail.com" class="btn primary-btn">
-        Send Me an Email
-      </a>
+        <div class="contact-info">
 
-      <p class="email">habteyy17@gmail.com</p>
+          <h3>Let's Connect</h3>
+
+          <p>
+            I am open to learning opportunities,
+            collaborations and discussing web development ideas.
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉</div>
+            <div>
+              <span>EMAIL</span>
+              <a href="mailto:habteyy17@gmail.com">
+                habteyy17@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <span>LOCATION</span>
+              <p>University of Gondar, Gondar, Ethiopia</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🌐</div>
+            <div>
+              <span>LANGUAGES</span>
+              <p>Amharic & English</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/bini225658-byte"
+               target="_blank"
+               rel="noopener noreferrer">
+              GitHub
+            </a>
+
+            <a href="https://t.me/teda319"
+               target="_blank"
+               rel="noopener noreferrer">
+              Telegram
+            </a>
+          </div>
+
+        </div>
+
+        <div class="contact-message">
+
+          <h3>Send Me an Email</h3>
+
+          <p>
+            Click the button below to contact me through email.
+          </p>
+
+          <a class="btn primary-btn"
+             href="mailto:habteyy17@gmail.com?subject=Portfolio%20Contact">
+            Send Message
+          </a>
+
+        </div>
+
+      </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
+
+  <!-- FOOTER -->
   <footer>
-    <p>© 2026 Daniel. All Rights Reserved.</p>
+    <p id="copyright"></p>
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
