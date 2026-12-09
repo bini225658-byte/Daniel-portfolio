@@ -1,28 +1,28 @@
-
+// MOBILE NAVIGATION
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
-// Mobile Navigation
-menuBtn.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
+menuBtn.addEventListener("click", function () {
+  const isOpen = navLinks.classList.toggle("active");
 
-  const isOpen = navLinks.classList.contains("active");
-
-  menuBtn.setAttribute("aria-expanded", isOpen);
   menuBtn.textContent = isOpen ? "✕" : "☰";
+  menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation menu" : "Open navigation menu"
+  );
 });
 
-// Close menu after clicking a navigation link
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
+// CLOSE MENU WHEN A LINK IS CLICKED
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+  link.addEventListener("click", function () {
     navLinks.classList.remove("active");
-    menuBtn.setAttribute("aria-expanded", "false");
     menuBtn.textContent = "☰";
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Open navigation menu");
   });
 });
 
-// Automatic Copyright Year
-const copyright = document.getElementById("copyright");
-
-copyright.textContent =
-  `© ${new Date().getFullYear()} Daniel. All Rights Reserved.`;
+// AUTOMATIC COPYRIGHT YEAR
+document.getElementById("year").textContent =
+  new Date().getFullYear();
